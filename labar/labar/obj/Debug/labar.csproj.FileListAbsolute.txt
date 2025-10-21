@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\labar\labar\bin\Debug\labar.exe.config
+C:\Users\user\Desktop\labar\labar\bin\Debug\labar.exe
+C:\Users\user\Desktop\labar\labar\bin\Debug\labar.pdb
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.Form1.resources
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.Properties.Resources.resources
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.csproj.GenerateResource.cache
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.exe
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.pdb
+C:\Users\user\Desktop\labar\labar\obj\Debug\labar.exe.config
